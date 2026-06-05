@@ -1,0 +1,9 @@
+.env
+spider_data/
+logs/
+lmstudio/
+models/
+__pycache__/
+*.pyc
+environment
+main.py

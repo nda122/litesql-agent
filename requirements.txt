@@ -1,0 +1,6 @@
+langgraph>=0.3.7
+langchain-core>=1.4.0
+langchain-openai>=1.2.2
+python-dotenv>=1.2.2
+langfuse>=4.6.1
+typing-extensions>=4.12.0
